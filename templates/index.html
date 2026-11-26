@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+    <meta name="description" content="LH 모집공고, 주택 공급계획, 청약 FAQ를 질문하고 답변의 참고 출처를 확인할 수 있는 포트폴리오 프로젝트입니다.">
+    <meta name="theme-color" content="#ffffff">
+    <title>LH 주택청약 AI 도우미</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <script src="../static/js/chat.js" defer></script>
+</head>
+<body data-chat-mode="{{ chat_mode | default('mock') }}">
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></symbol>
+        <symbol id="icon-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7a1 1 0 0 1 1-1h6v15m0-10h6a1 1 0 0 1 1 1v9M8.5 10h.01M8.5 14h.01M8.5 18h.01M15.5 15h.01M15.5 18h.01"/></symbol>
+        <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+        <symbol id="icon-guide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14m4-9h4m-4 4h4"/></symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 11h16m-11 5h2m3 0h2"/></symbol>
+        <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-5.5-2.8-9-2v14c3.5-.8 7 0 9 2 2-2 5.5-2.8 9-2V4c-3.5-.8-7 0-9 2v14"/></symbol>
+        <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+        <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="M10.5 2.5 12.7 9l6.5 2.2-6.5 2.2-2.2 6.5-2.2-6.5-6.5-2.2L8.3 9l2.2-6.5ZM19 3v5m-2.5-2.5h5M19 16v5m-2.5-2.5h5"/></symbol>
+        <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 3v-5a2 2 0 0 1-1-1.7V6a2 2 0 0 1 2-2Z"/><path d="M7 9h10M7 13h7"/></symbol>
+        <symbol id="icon-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+        <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></symbol>
+        <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+        <symbol id="icon-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-9 9m8-1v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+        <symbol id="icon-file" viewBox="0 0 24 24"><path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9z M13 3v6h6M8 13h8m-8 4h6"/></symbol>
+        <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.3 4.8a2 2 0 0 1 3.4 0l7.6 12.9A2 2 0 0 1 19.6 21H4.4a2 2 0 0 1-1.7-3.3l7.6-12.9ZM12 9v4m0 4h.01"/></symbol>
+        <symbol id="icon-retry" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6m2-12v6h-6"/></symbol>
+    </svg>
+
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#icon-home"></use></svg></span>
+                <div class="brand-text">
+                    <p class="brand-title">LH 주택청약 AI 도우미</p>
+                    <p class="brand-description">모집공고부터 공급계획, 청약 FAQ까지</p>
+                    <p class="brand-note">LH 비공식 포트폴리오</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span class="project-label">LH 비공식 포트폴리오</span>
+                <span class="mode-indicator" id="mode-indicator">
+                    <span class="mode-dot" aria-hidden="true"></span>
+                    <span id="mode-label">Mock 모드</span>
+                </span>
+                <button class="guide-toggle icon-button" type="button" id="guide-toggle" aria-controls="guide-panel" aria-expanded="false" aria-label="이용 안내 열기">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-guide"></use></svg>
+                </button>
+            </div>
+        </header>
+
+        <div class="app-body">
+            <button class="guide-overlay" id="guide-overlay" type="button" aria-label="이용 안내 닫기" tabindex="-1" hidden></button>
+            <aside class="guide-panel" id="guide-panel" aria-labelledby="guide-title">
+                <div class="guide-top">
+                    <span class="guide-mobile-title">청약 도우미</span>
+                    <button class="guide-close icon-button" id="guide-close" type="button" aria-label="이용 안내 닫기">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+                    </button>
+                </div>
+                <button class="new-chat" id="new-chat" type="button">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-plus"></use></svg>
+                    새 대화
+                </button>
+
+                <section class="guide-section" aria-labelledby="guide-title">
+                    <h2 id="guide-title">이용 안내</h2>
+                    <p>지역이나 주택 유형을 포함해 궁금한 점을 질문해 보세요. 답변 아래에서 검색 대상과 참고 출처를 확인할 수 있습니다.</p>
+                </section>
+
+                <section class="guide-section data-section" aria-labelledby="data-title">
+                    <h2 id="data-title">검색 데이터</h2>
+                    <ul class="dataset-list">
+                        <li class="dataset">
+                            <span class="dataset-icon dataset-icon--notices" aria-hidden="true"><svg class="icon"><use href="#icon-building"></use></svg></span>
+                            <div>
+                                <h3>LH 주택 모집공고</h3>
+                                <p>MariaDB <span aria-hidden="true">·</span> 공고별 기준</p>
+                            </div>
+                        </li>
+                        <li class="dataset">
+                            <span class="dataset-icon dataset-icon--plan" aria-hidden="true"><svg class="icon"><use href="#icon-calendar"></use></svg></span>
+                            <div>
+                                <h3>LH 연간 주택 공급계획</h3>
+                                <p>Elasticsearch <span aria-hidden="true">·</span> 2026년 3월</p>
+                            </div>
+                        </li>
+                        <li class="dataset">
+                            <span class="dataset-icon dataset-icon--faq" aria-hidden="true"><svg class="icon"><use href="#icon-book"></use></svg></span>
+                            <div>
+                                <h3>주택청약 FAQ</h3>
+                                <p>Elasticsearch <span aria-hidden="true">·</span> 2024년</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <p class="data-routing">질문에 따라 모집공고 DB, 문서 검색 또는 두 곳을 함께 조회합니다.</p>
+                </section>
+
+                <div class="data-note">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+                    <div>
+                        <p class="data-note-title">데이터 기준 시점</p>
+                        <p>2024년 FAQ와 2026년 3월 공급계획은 최신 정보와 다를 수 있습니다.</p>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="chat" id="chat-main" aria-label="주택청약 채팅">
+                <div class="chat-scroll" id="chat-scroll" tabindex="0" aria-label="대화 내용">
+                    <div class="chat-width conversation">
+                        <div id="welcome" class="welcome">
+                            <section class="hero" aria-labelledby="welcome-title">
+                                <div class="hero-text">
+                                    <span class="hero-icon" aria-hidden="true"><svg class="icon"><use href="#icon-sparkle"></use></svg></span>
+                                    <h1 id="welcome-title">어떤 주택을<br class="hero-break"> 찾고 계신가요?</h1>
+                                    <p>모집공고와 공급계획, 청약 조건을 질문해 보세요.</p>
+                                </div>
+                                <img class="hero-image" src="../static/images/housing-hero.webp" width="820" height="573" alt="" draggable="false">
+                            </section>
+
+                            <section class="suggestions" aria-labelledby="suggestions-title">
+                                <h2 id="suggestions-title">추천 질문</h2>
+                                <div class="suggestion-grid">
+                                    <button class="suggestion" type="button" data-question="경기도 행복주택 모집공고를 알려줘.">
+                                        <span class="suggestion-icon" aria-hidden="true"><svg class="icon"><use href="#icon-building"></use></svg></span>
+                                        <span>경기도 행복주택 모집공고를 알려줘.</span>
+                                    </button>
+                                    <button class="suggestion" type="button" data-question="현재 접수 중인 국민임대주택은?">
+                                        <span class="suggestion-icon" aria-hidden="true"><svg class="icon"><use href="#icon-calendar"></use></svg></span>
+                                        <span>현재 접수 중인 국민임대주택은?</span>
+                                    </button>
+                                    <button class="suggestion" type="button" data-question="특별공급과 일반공급의 차이는?">
+                                        <span class="suggestion-icon" aria-hidden="true"><svg class="icon"><use href="#icon-book"></use></svg></span>
+                                        <span>특별공급과 일반공급의 차이는?</span>
+                                    </button>
+                                    <button class="suggestion" type="button" data-question="완주삼봉 전용면적별 공급호수를 알려줘.">
+                                        <span class="suggestion-icon" aria-hidden="true"><svg class="icon"><use href="#icon-building"></use></svg></span>
+                                        <span>완주삼봉 전용면적별 공급호수를 알려줘.</span>
+                                    </button>
+                                    <button class="suggestion" type="button" data-question="경기도 행복주택 모집공고와 신청 조건을 알려줘.">
+                                        <span class="suggestion-icon" aria-hidden="true"><svg class="icon"><use href="#icon-chat"></use></svg></span>
+                                        <span>경기도 행복주택 모집공고와 신청 조건을 알려줘.</span>
+                                    </button>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="chat-log" id="chat-log" role="log" aria-label="주고받은 메시지" aria-live="polite" aria-relevant="additions text"></div>
+                    </div>
+                </div>
+
+                <div class="composer-area">
+                    <div class="chat-width">
+                        <form class="composer" id="chat-form">
+                            <label class="sr-only" for="question">주택청약 질문</label>
+                            <textarea name="question" id="question" rows="1" placeholder="주택청약에 대해 궁금한 점을 입력하세요."></textarea>
+                            <button class="send-message" id="send-message" type="submit" aria-label="질문 보내기" title="질문 보내기" disabled>
+                                <svg class="icon" aria-hidden="true"><use href="#icon-send"></use></svg>
+                            </button>
+                        </form>
+                        <div class="composer-notes">
+                            <p class="mock-disclaimer" id="mock-disclaimer"><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg><span>Mock 응답은 예시 데이터이며 실제 검색 결과가 아닙니다.</span></p>
+                            <p class="keyboard-hint"><kbd>Enter</kbd> 전송 <span aria-hidden="true">·</span> <kbd>Shift + Enter</kbd> 줄바꿈</p>
+                        </div>
+                        <p class="sr-only" id="chat-status" role="status" aria-live="polite"></p>
+                        <noscript><p class="no-script">채팅을 이용하려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
