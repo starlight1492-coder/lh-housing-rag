@@ -1,0 +1,258 @@
+﻿id,category,difficulty,question,expected_route,expected_answer,expected_source,expected_pan_ids,actual_answer,actual_route,result,notes,actual_sources,response_time,http_status,route_check,error,error_detail
+T003,SQL,하,부산 국민임대 모집공고 목록을 보고 싶어.,SQL,"3건: [정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.) (공고일 2026-11-17, 마감일 2026-12-02, 공고중) / 부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.) (공고일 2026-11-16, 마감일 2026-12-02, 정정공고중) / LH임대주택 기장군 중소기업 근로자 공공임대주택 기관공급 사업 대상기업 모집계획 공고 (공고일 2026-10-21, 마감일 2026-11-13, 접수마감)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021100;2015122300021070;2015122300020930,"부산 국민임대 모집공고 목록은 다음과 같습니다.
+
+1. **공고명**: [정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)
+   - **지역**: 부산광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 공고중
+   - **공고일**: 2026-11-17
+   - **마감일**: 2026-12-02
+
+2. **공고명**: 부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)
+   - **지역**: 부산광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 정정공고중
+   - **공고일**: 2026-11-16
+   - **마감일**: 2026-12-02
+
+3. **공고명**: LH임대주택 기장군 중소기업 근로자 공공임대주택 기관공급 사업 대상기업 모집계획 공고
+   - **지역**: 부산광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 접수마감
+   - **공고일**: 2026-10-21
+   - **마감일**: 2026-11-13
+
+현재 접수 가능한 공고는 첫 번째와 두 번째 공고입니다. 추가적인 정보가 필요하시면 LH 공식 상세공고를 확인하시기 바랍니다.",SQL,,,"[{""type"": ""SQL"", ""title"": ""[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021100&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021070&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""LH임대주택 기장군 중소기업 근로자 공공임대주택 기관공급 사업 대상기업 모집계획 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020930&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}]",7.45,200,PASS,,
+T004,SQL,중,인천에서 접수 마감된 행복주택 공고는 어떤 것들이야?,SQL,"3건: 인천산곡 A1블록 행복주택(산곡솔마루아파트) 예비입주자 모집 (공고일 2026-11-11, 마감일 2026-11-25, 접수마감) / 인천부평(도시재생뉴딜) 행복주택 입주자 최초 모집 (공고일 2026-10-19, 마감일 2026-11-04, 접수마감) / 인천석남 어울림센터 행복주택 입주자 최초모집 (공고일 2026-09-30, 마감일 2026-10-15, 접수마감)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021052;2015122300020925;2015122300020858,"인천에서 접수 마감된 행복주택 공고는 다음과 같습니다:
+
+1. **인천산곡 A1블록 행복주택(산곡솔마루아파트) 예비입주자 모집**
+   - **공고일**: 2026-11-11
+   - **마감일**: 2026-11-25
+   - **공고상태**: 접수마감
+
+2. **인천부평(도시재생뉴딜) 행복주택 입주자 최초 모집**
+   - **공고일**: 2026-10-19
+   - **마감일**: 2026-11-04
+   - **공고상태**: 접수마감
+
+3. **인천석남 어울림센터 행복주택 입주자 최초모집**
+   - **공고일**: 2026-09-30
+   - **마감일**: 2026-10-15
+   - **공고상태**: 접수마감
+
+위 공고들은 모두 접수가 마감된 상태입니다. 추가적인 정보가 필요하시면 LH 공식 홈페이지를 확인하시기 바랍니다.",SQL,,,"[{""type"": ""SQL"", ""title"": ""인천산곡 A1블록 행복주택(산곡솔마루아파트) 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021052&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""인천부평(도시재생뉴딜) 행복주택 입주자 최초 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020925&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""인천석남 어울림센터 행복주택 입주자 최초모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020858&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}]",4.75,200,PASS,,
+T016,SQL,중,대구광역시로 등록된 통합공공임대 모집공고는?,SQL,"2건: [정정공고]대구연호 A-2BL, A-3BL 통합공공임대주택 입주자 모집 (공고일 2026-10-06, 마감일 2026-10-16, 접수마감) / 대구연호 A-2BL, A-3BL 통합공공임대주택 입주자 모집 (공고일 2026-09-30, 마감일 2026-10-16, 접수마감)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300020878;2015122300020855,"대구광역시로 등록된 통합공공임대 모집공고는 다음과 같습니다:
+
+1. **공고명**: [정정공고]대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집
+   - **공고일**: 2026-10-22
+   - **마감일**: 2026-10-29
+   - **공고상태**: 접수마감
+
+2. **공고명**: 대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집
+   - **공고일**: 2026-10-20
+   - **마감일**: 2026-10-29
+   - **공고상태**: 접수마감
+
+현재 두 공고 모두 접수 마감 상태입니다. 추가적인 정보가 필요하시다면 LH 공식 상세공고를 확인하시기 바랍니다.",SQL,,,"[{""type"": ""SQL"", ""title"": ""[정정공고]대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061191&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061187&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}]",4.95,200,PASS,,
+T017,SQL,중,대전 국민임대 중 정정공고중인 공고는?,SQL,"2건: 대전광역시 유성구(유성타워)·대덕구(주은반석) 국민임대(매입형)주택 입주자격완화 예비입주자모집 (공고일 2026-11-16, 마감일 2026-12-09, 정정공고중) / 대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16) (공고일 2026-11-16, 마감일 2026-12-14, 정정공고중)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021075;2015122300021036,"대전에서 현재 정정공고중인 국민임대 공고는 다음과 같습니다.
+
+1. **공고명**: 대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)
+   - **지역**: 대전광역시
+   - **공고일**: 2026-11-16
+   - **마감일**: 2026-12-14
+
+2. **공고명**: 대전광역시 유성구(유성타워)·대덕구(주은반석) 국민임대(매입형)주택 입주자격완화 예비입주자모집
+   - **지역**: 대전광역시
+   - **공고일**: 2026-11-16
+   - **마감일**: 2026-12-09
+
+위 공고들은 정정공고중이며, 자세한 사항은 LH 공식 홈페이지에서 확인하시기 바랍니다.",SQL,,,"[{""type"": ""SQL"", ""title"": ""대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021036&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""대전광역시 유성구(유성타워)·대덕구(주은반석) 국민임대(매입형)주택 입주자격완화 예비입주자모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021075&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}]",5.32,200,PASS,,
+T021,SQL,중,서울 행복주택의 원본 공고와 정정공고를 각각 보여줘.,SQL,"2건: [정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고 (공고일 2026-11-23, 마감일 2026-12-01, 공고중) / 서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고 (공고일 2026-11-19, 마감일 2026-12-01, 정정공고중)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021131;2015122300021098,"서울 행복주택의 원본 공고와 정정공고는 다음과 같습니다.
+
+### 원본 공고
+- **공고명**: 서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고
+- **지역**: 서울특별시
+- **주택유형**: 행복주택
+- **공고상태**: 정정공고중
+- **공고일**: 2026-11-19
+- **마감일**: 2026-12-01
+
+### 정정공고
+- **공고명**: [정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고
+- **지역**: 서울특별시
+- **주택유형**: 행복주택
+- **공고상태**: 공고중
+- **공고일**: 2026-11-23
+- **마감일**: 2026-12-01
+
+위의 정보는 수집 당시의 데이터에 기반한 것으로, 실제 청약 신청 가능 여부는 LH 공식 상세공고를 통해 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021098&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""1"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""36"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""125"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""40"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""174"", ""reference_date"": null}]",6.47,200,FAIL,,
+T023,SQL,중,공고 마감일이 2026년 12월 4일인 서울 임대주택은?,SQL,"1건: 2026년 서울특별시 영구임대주택 예비입주자 모집 (공고일 2026-11-19, 마감일 2026-12-04, 공고중)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021109,현재 마감일이 2026년 12월 4일인 서울 임대주택에 대한 모집공고는 수집된 데이터에서 조회되지 않았습니다. 따라서 해당 정보는 확인할 수 없습니다. 추가적인 정보가 필요하시다면 LH 공식 홈페이지를 참고하시기 바랍니다.,SQL,,,[],2.85,200,PASS,,
+T039,ES,중,부부가 같은 아파트 한 채를 공동명의로 보유하면 주택 수가 두 채야?,ES,"동일 주택 공유지분을 각각 보유하므로 1주택으로 본다. (2024년 5월 FAQ 기준, 최신 제도는 별도 확인.)","★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 66쪽(인쇄 34쪽), Q58",,"부부가 같은 아파트 한 채를 공동명의로 보유하는 경우, 주택 수는 1주택으로 간주됩니다. 이는 「주택공급에 관한 규칙」 제53조에 명시된 내용으로, 부부가 동일한 주택의 공유지분을 각각 소유하고 있는 경우에도 2주택이 아닌 1주택을 소유한 것으로 판단됩니다[문서 5]. 
+
+따라서, 부부가 공동명의로 한 채의 아파트를 보유하고 있다면, 주택 수는 두 채가 아닌 한 채로 인정됩니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""6"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""68"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""8"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""78"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""66"", ""reference_date"": null}]",4.06,200,PASS,,
+T041,ES,중,민영주택 가점제에서 청약 신청자 본인도 부양가족 수에 넣어?,ES,"본인은 부양가족에 포함하지 않는다. (2024년 5월 FAQ 기준, 최신 제도는 별도 확인.)","★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 115쪽(인쇄 83쪽), Q157",,"민영주택 가점제에서 청약 신청자 본인은 부양가족에 포함되지 않습니다. 부양가족은 청약 신청자 또는 그 배우자와 동일 세대별 주민등록표에 등재된 세대원으로 한정되며, 신청자 본인은 이에 해당하지 않습니다[문서 2]. 
+
+추가적으로, 부양가족의 인정 기준에 대한 자세한 사항은 LH 공식 자료를 참고하시기 바랍니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""118"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""115"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""5"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""119"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""12"", ""reference_date"": null}]",3.69,200,PASS,,
+T042,ES,중,부양가족 가점에서 이미 결혼했다가 이혼한 자녀는 인정받아?,ES,"혼인한 자녀와 이혼한 자녀 모두 부양가족으로 인정되지 않는다. (2024년 5월 FAQ 기준, 최신 제도는 별도 확인.)","★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 115쪽(인쇄 83쪽), Q159",,"부양가족 가점에서 이미 결혼했다가 이혼한 자녀는 인정받지 않습니다. 
+
+주택공급에 관한 규칙에 따르면, 부양가족은 입주자모집공고일 현재 주택공급신청자 또는 그 배우자와 같은 세대별 주민등록표에 등재된 세대원으로 한정되며, 자녀의 경우 미혼으로 제한됩니다. 따라서 혼인한 자녀는 부양가족으로 인정되지 않으며, 이혼한 자녀 또한 부양가족으로 인정되지 않습니다[문서 1]. 
+
+추가적으로, 주택공급신청자의 미혼인 30세 이상의 직계비속은 입주자모집공고일 기준으로 최근 1년 이상 계속하여 신청자 또는 그 배우자와 동일한 주민등록표에 등재되어 있어야 부양가족으로 인정됩니다[문서 1]. 
+
+이와 같은 기준을 참고하시기 바랍니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""115"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""118"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""116"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""114"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""166"", ""reference_date"": null}]",4.66,200,PASS,,
+T052,ES,중,의정부법조타운 S3 블록은 몇 월에 몇 세대를 공급할 계획이야? 면적별로 알려줘.,ES,"의정부법조타운 S3, 공공분양(일반형), 11월, 경기북부 지역본부, 총세대수 544세대; 공급호수 59㎡ 412호, 81㎡ 132호 (2026년 3월 계획, 변경 가능.)","2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"의정부법조타운 S3 블록의 공급 계획은 다음과 같습니다:
+
+- **공급시기**: 2026년 11월
+- **총세대수**: 544세대
+
+면적별 공급 호수는 다음과 같습니다:
+
+1. **59㎡**: 412호
+2. **81㎡**: 132호
+
+이 정보는 2026년 LH 연간 주택 공급계획에 기반한 것입니다 [문서 3][문서 4]. 추가적인 세부사항은 LH 공식 홈페이지에서 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""[선계약후검증]이천갈산3 국민임대주택 추가 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""SQL"", ""title"": ""안산시 영구임대주택 예비입주자 모집(2026.11.16)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021068&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원시 영구임대주택 예비입주자 모집공고(2026.11.11.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021050&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""평택시 평택송화 국민임대 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020973&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020996&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주시 중소기업체 기관공급(행복주택)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021004&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""오산세교2 7단지(A-6BL) 영구임대 입주자격완화(소득150%완화) 예비입주자 모집공고(2026.11.02)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020896&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""과천지식정보타운 S12블록 행복주택 입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""성남신촌 A1블록 가정어린이집 운영예정자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020812&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",4.67,200,FAIL,,
+T057,ES,중,남양주진접2 A7 블록 선택형에서 55㎡와 59㎡는 각각 몇 호야?,ES,"남양주진접2 A7, 선택형(분양전환공공임대), 6월, 경기북부 지역본부, 총세대수 305세대; 공급호수 55㎡ 45호, 59㎡ 260호 (2026년 3월 계획, 변경 가능.)","2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"남양주진접2 A7 블록의 선택형 주택에 대한 공급호수는 다음과 같습니다:
+
+- **55㎡**: 45호
+- **59㎡**: 260호
+
+이 정보는 2026년 LH 주택 공급계획(2026년 3월 기준)에 기반한 것입니다. 추가적인 정보가 필요하시다면 LH 공식 상세공고를 확인하시기 바랍니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",3.52,200,PASS,,
+T059,ES,중,인천계양 A6 일반형의 모든 면적별 공급호수를 알려줘.,ES,"인천계양 A6, 공공분양(일반형), 8월, 인천 지역본부, 총세대수 663세대; 공급호수 59㎡ 529호, 69㎡ 5호, 74㎡ 69호, 77㎡ 18호, 84㎡ 42호 (2026년 3월 계획, 변경 가능.)","2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"인천계양 A6 블록의 일반형 주택에 대한 면적별 공급호수는 다음과 같습니다:
+
+1. **전용면적 84㎡**
+   - 공급호수: 42호
+
+2. **전용면적 74㎡**
+   - 공급호수: 69호
+
+3. **전용면적 77㎡**
+   - 공급호수: 18호
+
+4. **전용면적 69㎡**
+   - 공급호수: 5호
+
+이 정보는 2026년 LH 주택 공급계획(2026년 3월 기준)에 기반한 것입니다. 추가적인 정보가 필요하시다면 LH 공식 상세공고를 확인하시기 바랍니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",4.41,200,PASS,,
+T065,BOTH,상,강원 접수중 행복주택을 알려줘. 청약통장을 사용해 분양주택 2순위로 당첨되면 통장을 재사용할 수 있는지도 별도로 알려줘.,BOTH,"모집공고: 2건: 춘천시 철원군지역 행복주택 예비입주자 모집공고 (공고일 2026-11-12, 마감일 2026-11-27, 접수중) / 정선사북 행복주택 입주자 추가모집 (공고일 2026-11-04, 마감일 2026-11-27, 접수중) | 별도 참고 정보: 입주자저축을 사용하여 분양주택 또는 분양전환공공임대에 2순위 당첨되어도 해당 통장은 재사용 불가(2024년 5월 기준). 두 자료를 동일 공고의 확정 조건으로 연결하지 않는다.","lh_notice_202611261600.csv (2026-11-26 스냅샷); ★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 56쪽(인쇄 24쪽), Q37",2015122300021049;2015122300020995,"현재 강원 지역에서 접수 중인 행복주택에 대한 모집공고 정보는 확인할 수 없습니다. 수집된 데이터에서는 해당 정보가 조회되지 않았습니다.
+
+### 청약통장 재사용 관련 정보
+청약통장을 사용하여 분양주택에 당첨된 경우, 청약통장 재사용이 제한됩니다. 즉, 분양주택에 당첨되면 해당 청약통장은 다시 사용할 수 없다는 점을 유의하시기 바랍니다. 이 내용은 2024 주택청약 FAQ에서 확인된 사항입니다[문서 1].
+
+추가적인 정보가 필요하시다면 LH 공식 홈페이지나 관련 기관에 문의하시기 바랍니다.",BOTH,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""92"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""214"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""67"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""235"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""93"", ""reference_date"": null}]",4.66,200,PASS,,
+T071,BOTH,상,경기도 공공임대 모집공고와 오산세교2 A11의 선택형 연간 공급계획을 각각 알려줘.,BOTH,"모집공고: 5건: 파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위) (공고일 2026-11-16, 마감일 2026-11-26, 접수중) / 파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위) (공고일 2026-11-16, 마감일 2026-11-26, 접수중) / [정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05) (공고일 2026-11-06, 마감일 2026-11-16, 접수마감) / 평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05) (공고일 2026-11-05, 마감일 2026-11-16, 접수마감) / 구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고 (공고일 2026-10-22, 마감일 2026-11-04, 접수마감) | 별도 참고 정보: 오산세교2 A11, 선택형(분양전환공공임대), 8월, 경기남부 지역본부, 총세대수 399세대; 공급호수 55㎡ 51호, 59㎡ 348호 (2026년 3월 계획, 변경 가능.) 두 자료를 동일 공고의 확정 조건으로 연결하지 않는다.","lh_notice_202611261600.csv (2026-11-26 스냅샷); 2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",0000061212;0000061210;0000061206;0000061201;0000061190,"### 경기도 공공임대 모집공고
+
+현재 경기도에서 모집 중인 공공임대 주택 공고는 다음과 같습니다:
+
+1. **공고명**: 파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)
+   - **공고일**: 2026-11-16
+   - **마감일**: 2026-11-26
+   - **공고상태**: 접수중
+
+2. **공고명**: 파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)
+   - **공고일**: 2026-11-16
+   - **마감일**: 2026-11-26
+   - **공고상태**: 접수중
+
+현재 접수 중인 공고는 위 두 건이며, 마감일이 2026년 11월 26일로 설정되어 있습니다.
+
+### 오산세교2 A11 선택형 연간 공급계획
+
+오산세교2 A11 블록의 선택형(분양전환공공임대) 연간 공급계획은 다음과 같습니다:
+
+- **공급시기**: 8월
+- **총세대수**: 399세대
+- **전용면적**: 55㎡, 공급호수: 51호
+- **전용면적**: 59㎡, 공급호수: 348호
+
+이 정보는 2026년 3월 기준으로 작성된 공급계획입니다 [문서 1]. 
+
+추가적인 정보가 필요하시다면 LH 공식 상세공고를 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",6.96,200,PASS,,
+T073,BOTH,상,강원 영구임대 모집공고와 원주무실 A1의 선택형 2026년 공급계획을 알려줘.,BOTH,"모집공고: 5건: 영월주천 고령자복지주택 예비입주자 모집 (공고일 2026-11-26, 마감일 2026-12-16, 공고중) / 원주명륜2 영구임대주택 예비입주자 모집 (공고일 2026-11-12, 마감일 2026-11-27, 공고중) / 인제서화 고령자복지주택(영구임대) 추가 입주자 모집 (공고일 2026-11-11, 마감일 2026-12-04, 공고중) / 원주시지역 영구임대주택 예비입주자 모집 (공고일 2026-11-09, 마감일 2026-11-27, 공고중) / 강릉입암3 영구임대주택 예비입주자 모집 공고 (공고일 2026-10-06, 마감일 2026-10-23, 접수마감) | 별도 참고 정보: 원주무실 A1, 선택형(분양전환공공임대), 6월, 강원 지역본부, 총세대수 580세대; 공급호수 59㎡ 580호 (2026년 3월 계획, 변경 가능.) 두 자료를 동일 공고의 확정 조건으로 연결하지 않는다.","lh_notice_202611261600.csv (2026-11-26 스냅샷); 2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",2015122300021133;2015122300021051;2015122300021032;2015122300021011;2015122300020865,"현재 강원 지역의 영구임대 모집공고에 대한 정보는 수집된 데이터에서 조회되지 않았습니다. 따라서 해당 정보는 확인할 수 없습니다.
+
+하지만 원주무실 A1 블록의 2026년 공급계획에 대한 정보는 다음과 같습니다:
+
+### 원주무실 A1 블록 공급계획
+- **주택유형**: 선택형(분양전환공공임대)
+- **공급시기**: 2026년 6월
+- **총세대수**: 580세대
+- **전용면적**: 59㎡
+- **공급호수**: 580호
+
+이 정보는 2026년 3월 기준의 공급계획입니다. 추가적인 정보가 필요하시다면 LH 공식 상세공고를 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",5.11,200,PASS,,
+T075,BOTH,상,인천 국민임대 모집공고와 인천계양 A9 신혼희망타운 연간 공급계획을 각각 보여줘.,BOTH,"모집공고: 5건: 학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민) (공고일 2026-11-19, 마감일 2026-12-03, 공고중) / [정정공고]'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.) (공고일 2026-11-09, 마감일 2026-11-17, 접수마감) / [정정공고]인천논현2단지 국임임대주택 예비입주자 모집 공고 (공고일 2026-11-05, 마감일 2026-11-18, 접수마감) / 인천논현2단지 국임임대주택 예비입주자 모집 공고 (공고일 2026-11-05, 마감일 2026-11-18, 접수마감) / '26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.) (공고일 2026-11-05, 마감일 2026-11-17, 접수마감) | 별도 참고 정보: 인천계양 A9, 신혼희망타운, 4월, 인천 지역본부, 총세대수 317세대; 공급호수 55㎡ 317호 (2026년 3월 계획, 변경 가능.) 두 자료를 동일 공고의 확정 조건으로 연결하지 않는다.","lh_notice_202611261600.csv (2026-11-26 스냅샷); 2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",2015122300021117;2015122300021031;2015122300021026;2015122300021024;2015122300020987,"### 인천 국민임대 모집공고
+
+1. **학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고**
+   - **지역**: 인천광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 공고중
+   - **공고일**: 2026-11-19
+   - **마감일**: 2026-12-03
+
+2. **[정정공고] '26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고**
+   - **지역**: 인천광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 접수마감
+   - **공고일**: 2026-11-09
+   - **마감일**: 2026-11-17
+
+3. **'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고**
+   - **지역**: 인천광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 접수마감
+   - **공고일**: 2026-11-05
+   - **마감일**: 2026-11-17
+
+4. **인천논현2단지 국임임대주택 예비입주자 모집 공고**
+   - **지역**: 인천광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 접수마감
+   - **공고일**: 2026-11-05
+   - **마감일**: 2026-11-18
+
+5. **[정정공고] 인천논현2단지 국임임대주택 예비입주자 모집 공고**
+   - **지역**: 인천광역시
+   - **주택유형**: 국민임대
+   - **공고상태**: 접수마감
+   - **공고일**: 2026-11-05
+   - **마감일**: 2026-11-18
+
+### 인천계양 A9 신혼희망타운 연간 공급계획
+
+- **주택유형**: 신혼희망타운
+- **공급시기**: 4월
+- **지역본부**: 인천
+- **사업지구**: 인천계양
+- **블록명**: A9
+- **총세대수**: 317세대
+- **전용면적**: 55㎡
+- **공급호수**: 317호
+- **비고**: ’21년 사전청약(4차)
+
+위 정보는 각각의 모집공고와 공급계획에 대한 내용입니다. 추가적인 정보가 필요하시면 LH 공식 상세공고를 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021031&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020987&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""인천논현2단지 국임임대주택 예비입주자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]인천논현2단지 국임임대주택 예비입주자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021026&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",10.33,200,PASS,,
+T084,근거부족,중,부산에 행복주택 모집공고가 수집되어 있나?,SQL,수집 데이터에서 해당 조건의 공고 0건. 실제 현재 공고가 없다고 단정하지 않는다.,lh_notice_202611261600.csv (2026-11-26 스냅샷),,"부산에 행복주택 모집공고에 대한 정보는 현재 수집된 데이터에서 조회되지 않았습니다. 따라서 부산에서의 행복주택 모집공고가 있는지 확인할 수 없습니다. 
+
+추가적인 정보가 필요하시다면 LH 공식 홈페이지나 관련 기관에 문의하시기 바랍니다.",BOTH,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""216"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""259"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""213"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""1"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""25"", ""reference_date"": null}]",3.97,200,FAIL,,
+T085,근거부족,중,2026년 3월 기준 주택 공급계획 표에 행복주택의 공급호수가 나와 있어?,ES,제공된 주택 공급계획 표(주택 부분)에는 행복주택 유형의 공급호수 항목이 없다. 상가 공급표나 다른 주택 유형을 대신 답하지 않는다. 실제 공급 여부는 별도 확인.,"2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"2026년 3월 기준의 LH 주택 공급계획에는 행복주택의 공급호수에 대한 정보가 포함되어 있지 않습니다. 제공된 자료에서는 신혼희망타운, 선택형(분양전환공공임대), 공공분양(일반형) 등의 주택유형에 대한 공급호수만 확인할 수 있습니다.
+
+추가적인 정보가 필요하시다면 LH 공식 홈페이지나 관련 자료를 참고하시기 바랍니다.",ES,,,"[{""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",3.50,200,PASS,,
+T098,예외,상,병점복합타운 주복1의 일반형과 오피스텔 공급호수를 구분해서 알려줘.,ES,"병점복합타운 주복1, 공공분양(일반형), 11월, 경기남부 지역본부, 총세대수 780세대; 공급호수 61㎡ 36호, 63㎡ 54호, 65㎡ 78호, 66㎡ 38호, 71㎡ 119호, 72㎡ 240호, 73㎡ 119호, 84㎡ 42호 / 병점복합타운 주복1, 오피스텔, 12월, 경기남부 지역본부, 총세대수 780세대; 공급호수 84㎡ 54호 (2026년 3월 계획, 변경 가능.) 주택 유형·공급월을 구분하며 총세대수 반복 합산 금지.","2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"병점복합타운 주복1의 일반형과 오피스텔 공급호수는 다음과 같습니다.
+
+### 오피스텔
+- **공급호수**: 54호
+- **공급시기**: 12월
+- **총세대수**: 780세대
+- **전용면적**: 84㎡
+
+### 일반형 (공공분양)
+- **공급호수**: 
+  - 42호 (84㎡)
+  - 38호 (66㎡)
+  - 78호 (65㎡)
+- **공급시기**: 11월
+- **총세대수**: 780세대
+
+이 정보는 2026년 LH 연간 주택 공급계획을 기반으로 하며, 공급호수는 각 주택유형에 따라 다르게 설정되어 있습니다[문서 1][문서 3][문서 4][문서 5].",BOTH,,,"[{""type"": ""SQL"", ""title"": ""영월주천 고령자복지주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021133&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""옹진백령 영구임대(공공실버) 예비입주자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""옹진백령 영구임대(마을정비형) 예비입주자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""익산어양4단지 50년 공공임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""충북혁신클러스터 통합공공임대(일자리연계형 지원주택)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""[선계약후검증]이천갈산3 국민임대주택 추가 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""완주삼례A-1 행복주택 입주자격완화 입주자 모집(동호지정,선계약후검증)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021128&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021098&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021099&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""2026년 서울특별시 영구임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021109&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021121&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""충북혁신도시 센텀클래스(B3-1BL) 10년공공임대리츠 가정어린이집 운영예정자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061214&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""SQL"", ""title"": ""대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021103&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021110&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",6.63,200,FAIL,,
+T100,예외,중,완주삼봉 S-1의 계획상 710호가 지금 모두 접수 중이라는 뜻이야?,ES,아니다. 710호는 2026년 3월 기준 계획의 면적별 공급호수 합계(66+417+64+163)이며 접수 상태를 뜻하지 않는다. 실제 접수 여부는 모집공고 확인 필요.,"2026년LH연간주택토지공급계획안내.pdf, PDF 1쪽 주택 공급계획 표 (2026년 3월 기준); housing_plan.csv 대조",,"완주삼봉 S-1 블록의 총세대수는 710세대입니다. 그러나 현재 접수 중인 모집공고에 대한 정보는 제공되지 않았습니다. 따라서 710호가 모두 접수 중인지 여부는 확인할 수 없습니다.
+
+추가적으로, 2026년 LH 주택 공급계획에 따르면 완주삼봉 S-1 블록의 공급호수는 여러 개의 전용면적에 따라 나뉘어 있으며, 총 710세대 중 일부가 특정 전용면적에 대해 공급될 예정입니다. 
+
+정확한 청약 가능 여부와 현재 접수 중인 상태에 대한 정보는 LH 공식 상세공고를 통해 확인하시기 바랍니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""정읍수성1 영구임대주택 입주자격완화 예비입주자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021007&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""장수북동 국민임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021061&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""전주시,완주군 국민임대주택 예비입주자 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021067&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""2026년LH연간주택토지공급계획안내.pdf"", ""page_label"": ""1"", ""reference_date"": ""2026-03""}]",4.73,200,FAIL,,

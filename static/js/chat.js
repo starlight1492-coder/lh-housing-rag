@@ -20,6 +20,8 @@
     SQL: "MariaDB 검색",
     ES: "Elasticsearch 검색",
     BOTH: "MariaDB와 Elasticsearch 검색",
+    OUT_OF_SCOPE: "서비스 범위 외 질문",
+    CLARIFY: "추가 정보 필요"
   };
 
   const mockHousingNotice = {

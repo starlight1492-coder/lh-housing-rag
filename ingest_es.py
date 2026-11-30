@@ -77,7 +77,13 @@ for _, row in df.iterrows():
             "file_name": "2026년LH연간주택토지공급계획안내.pdf",
             "page_label": "1",
             "document_type": "공급계획",
-            "reference_date": "2026-03"
+            "reference_date": "2026-03",
+
+             # 검색 조건으로 사용할 메타데이터
+            "project_name": row["사업지구"].strip(),
+            "block": row["블록명"].strip(),
+            "housing_type": row["주택유형"].strip(),
+            "area": row["전용면적"].strip()
         }
     )
 

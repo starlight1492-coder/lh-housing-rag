@@ -78,6 +78,55 @@ def search_es(question):
         })
 
     return results
+# 공급계획 메타데이터 기반 정확 일치 검색
+def search_plan(
+    project_name=None,
+    block=None,
+    housing_type=None,
+    area=None
+):
+    # 공급계획 문서로 검색 대상 제한
+    filters = [
+        {"term": {
+            "metadata.document_type.keyword": "공급계획"
+        }}
+    ]
+    conditions = {
+        "project_name": project_name,
+        "block": block,
+        "housing_type": housing_type,
+        "area": area
+    }
+    # 유효한 검색 조건만 필터에 추가
+    for key, value in conditions.items():
+        if value is not None and str(value).strip():
+            filters.append({
+                "term": {
+                    f"metadata.{key}.keyword": str(value).strip()
+                }
+            })
+    # 벡터 유사도가 아닌 메타데이터 정확 일치 검색
+    result = es.search(
+        index=INDEX_NAME,
+        size=100,
+        track_total_hits=True,
+        query={
+            "bool": {
+                "filter": filters
+            }
+        }
+    )
+    results = []
+    for hit in result["hits"]["hits"]:
+
+        source = hit["_source"]
+
+        results.append({
+            "content": source["content"],
+            "score": hit["_score"],
+            "metadata": source["metadata"]
+        })
+    return results
 # --------------------------------------------------
 # 전체 저장 Node 개수 조회
 # --------------------------------------------------
@@ -103,38 +152,11 @@ def close_es():
 
 if __name__ == "__main__":
     try:
-        questions = ["청약통장 가입 조건은?"]
+        print(len(search_plan("고양창릉", "S-03")))
 
-        '''
-        questions = [
-            "2026년 서울 지역 주택 공급계획은?",
-            "청약통장 가입 조건은?",
-            "특별공급과 일반공급의 차이는?",
-            "행복주택 공급계획을 알려줘."
-        ]
-        '''
-        for question in questions:
+        print(len(search_plan("고양창릉", "S-03", area="59")))
 
-            results = search_es(question)
-
-            print("\n" + "=" * 50)
-            print("질문:", question)
-            print("검색 건수:", len(results))
-
-            for i, row in enumerate(results, start=1):
-                print(f"\n--- 검색 순위 {i} ---")
-                print("점수:", row["score"])
-                print("파일명:", row["metadata"].get("file_name"))
-                print("페이지:", row["metadata"].get("page_label"))
-                print("본문:", row["content"][:300])
-    
-    except Exception as e:
-
-        print("검색 오류:", e)
+        print(len(search_plan("고양창릉", "S-02", area="84")))
 
     finally:
-        print("메타데이터:", row["metadata"])
-        vector_store.close()
-        print("Elasticsearch 연결 종료")            
-   
-
+        close_es()

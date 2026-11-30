@@ -7,14 +7,13 @@ from DBConnection import get_db_connection
 # MariaDB 모집공고 검색
 # --------------------------------------------------
 
-def search_sql(region=None, housing_type=None, status=None):
-
+# --------------------------------------------------
+# 1. 공통 검색 조건 생성
+# --------------------------------------------------
+def build_conditions(region=None, housing_type=None, status=None):
     sql = """
-        SELECT *
-        FROM lh_notice
         WHERE 1 = 1
     """
-
     params = []
 
     if region:
@@ -28,8 +27,50 @@ def search_sql(region=None, housing_type=None, status=None):
     if status:
         sql += " AND PAN_SS = %s"
         params.append(status)
+    return sql,params    
+# --------------------------------------------------
+# 2. 모집공고 전체 건수 조회
+# --------------------------------------------------
+def count_sql(region=None, housing_type=None, status=None):
+    conditions, params = build_conditions(
+        region,
+        housing_type,
+        status
+    )
 
-    sql += " ORDER BY PAN_NT_ST_DT DESC LIMIT 20"
+    sql = "SELECT COUNT(*) AS total_count FROM lh_notice"
+    sql += conditions
+
+    conn = None
+    cursor = None
+
+    try:
+        conn = get_db_connection()
+        cursor = conn.cursor()
+
+        cursor.execute(sql, params)
+
+        result = cursor.fetchone()
+
+        return result["total_count"]
+
+    finally:
+        if cursor is not None:
+            cursor.close()
+
+        if conn is not None:
+            conn.close()   
+# --------------------------------------------------
+# 3. 모집공고 목록 검색
+# --------------------------------------------------
+def search_sql(region=None, housing_type=None, status=None):
+
+    conditions, params= build_conditions(
+        region,housing_type, status
+    )
+    sql = " SELECT * FROM lh_notice"
+    sql += conditions
+    sql += "ORDER BY PAN_NT_ST_DT DESC LIMIT 20"
 
     conn = None
     cursor = None
@@ -55,33 +96,23 @@ def search_sql(region=None, housing_type=None, status=None):
 
 if __name__ == "__main__":
 
-    # 1. 지역 검색
-    result = search_sql(region="경기도")
+    print("전체:", count_sql())
 
-    print("===== 지역 검색 =====")
-    print("반환 건수:", len(result))
+    print("국민임대:",
+          count_sql(housing_type="국민임대"))
 
-    for row in result:
-        print(row)
+    print("행복주택:",
+          count_sql(housing_type="행복주택"))
 
-    # 2. 주택 유형 검색
-    result = search_sql(housing_type="행복주택")
+    print("접수중:",
+          count_sql(status="접수중"))
 
-    print("===== 주택 유형 검색 =====")
-    print("반환 건수:", len(result))
+    print("복합 조건:",
+          count_sql(
+              region="강원특별자치도",
+              housing_type="행복주택",
+              status="접수중"
+          ))
 
-    for row in result:
-        print(row)
-
-    # 3. 복합 조건 검색
-    result = search_sql(
-        region="경기도",
-        housing_type="행복주택",
-        status="접수중"
-    )
-
-    print("===== 복합 조건 검색 =====")
-    print("반환 건수:", len(result))
-
-    for row in result:
-        print(row)
+    print("국민임대 목록 반환 건수:",
+          len(search_sql(housing_type="국민임대")))

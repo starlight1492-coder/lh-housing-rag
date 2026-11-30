@@ -1,0 +1,68 @@
+﻿id,category,difficulty,question,expected_route,expected_answer,expected_source,expected_pan_ids,actual_answer,actual_route,result,notes,actual_sources,response_time,http_status,route_check,error
+T001,SQL,하,경기도 행복주택 모집공고를 알려줘.,SQL,"6건: 수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23) (공고일 2026-11-23, 마감일 2026-12-04, 공고중) / [정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.) (공고일 2026-11-19, 마감일 2026-12-02, 공고중) / 수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.) (공고일 2026-11-18, 마감일 2026-12-02, 정정공고중) / 파주시 중소기업체 기관공급(행복주택) (공고일 2026-11-05, 마감일 2026-11-17, 접수마감) / 과천지식정보타운 S12블록 행복주택 입주자 모집공고 (공고일 2026-10-28, 마감일 2026-11-12, 접수마감) / 화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.) (공고일 2026-10-27, 마감일 2026-11-12, 접수마감)",lh_notice_202611261600.csv (2026-11-26 스냅샷),2015122300021130;2015122300021119;2015122300021108;2015122300021004;2015122300020960;2015122300020958,"경기도의 행복주택 모집공고는 다음과 같습니다:
+
+1. **수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집**
+   - **공고일**: 2026-11-23
+   - **마감일**: 2026-12-04
+   - **공고상태**: 공고중
+
+2. **[정정공고] 수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]**
+   - **공고일**: 2026-11-19
+   - **마감일**: 2026-12-02
+   - **공고상태**: 공고중
+
+3. **수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]**
+   - **공고일**: 2026-11-18
+   - **마감일**: 2026-12-02
+   - **공고상태**: 정정공고중
+
+4. **파주시 중소기업체 기관공급(행복주택)**
+   - **공고일**: 2026-11-05
+   - **마감일**: 2026-11-17
+   - **공고상태**: 접수마감
+
+5. **과천지식정보타운 S12블록 행복주택 입주자 모집공고**
+   - **공고일**: 2026-10-28
+   - **마감일**: 2026-11-12
+   - **공고상태**: 접수마감
+
+6. **화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]**
+   - **공고일**: 2026-10-27
+   - **마감일**: 2026-11-12
+   - **공고상태**: 접수마감
+
+현재 접수 가능한 공고는 ""수원시지역 호매실21단지, 고등2단지 행복주택""과 ""수원당수 1, 2단지 행복주택""입니다. 자세한 사항은 LH 공식 홈페이지에서 확인하시기 바랍니다.",SQL,,,"[{""type"": ""SQL"", ""title"": ""수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주시 중소기업체 기관공급(행복주택)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021004&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""과천지식정보타운 S12블록 행복주택 입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}]",8.50,200,PASS,
+T031,ES,중,"과천에서 분양하는 주택의 해당 주택건설지역은 경기도 전체야, 과천시야?",ES,"과천시가 해당 주택건설지역이다. (2024년 5월 FAQ 기준, 최신 제도는 별도 확인.)","★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 39쪽(인쇄 7쪽), Q1",,"경기도 과천시에서 공급되는 주택의 해당 주택건설지역은 과천시입니다. 즉, 과천시가 해당 주택건설지역에 해당하며, 경기도 전체가 아닌 과천시로 한정됩니다. 
+
+이 정보는 2024년 주택청약 FAQ에서 확인된 내용입니다[문서 1].",BOTH,,,"[{""type"": ""SQL"", ""title"": ""[선계약후검증]이천갈산3 국민임대주택 추가 모집"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021124&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021108&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""SQL"", ""title"": ""안산시 영구임대주택 예비입주자 모집(2026.11.16)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021068&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""수원시 영구임대주택 예비입주자 모집공고(2026.11.11.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021050&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""[정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""평택시 평택송화 국민임대 예비입주자 모집공고(2026.11.05)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020973&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020996&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026""}, {""type"": ""SQL"", ""title"": ""파주시 중소기업체 기관공급(행복주택)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021004&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""오산세교2 7단지(A-6BL) 영구임대 입주자격완화(소득150%완화) 예비입주자 모집공고(2026.11.02)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020896&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026""}, {""type"": ""SQL"", ""title"": ""과천지식정보타운 S12블록 행복주택 입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026""}, {""type"": ""SQL"", ""title"": ""성남신촌 A1블록 가정어린이집 운영예정자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020812&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""39"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""36"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""36"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""38"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""56"", ""reference_date"": null}]",3.10,200,FAIL,
+T061,BOTH,상,"서울 행복주택 모집공고를 보여주고, 별도로 2024 FAQ의 공공임대 부부 중복신청 규정도 알려줘.",BOTH,"모집공고: 2건: [정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고 (공고일 2026-11-23, 마감일 2026-12-01, 공고중) / 서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고 (공고일 2026-11-19, 마감일 2026-12-01, 정정공고중) | 별도 참고 정보: FAQ Q195는 공공임대주택 당첨자 선정에 부부 중복신청이 적용되지 않으며 선 계약분이 유효하다고 설명한다(2024년 5월 기준). 해당 행복주택 공고별 세부 조건은 별도 확인. 두 자료를 동일 공고의 확정 조건으로 연결하지 않는다.","lh_notice_202611261600.csv (2026-11-26 스냅샷); ★ 2024 주택청약 FAQ.pdf (2024년 5월 기준), PDF 133쪽(인쇄 101쪽), Q195",2015122300021131;2015122300021098,"### 서울 행복주택 모집공고
+
+현재 서울에서 모집 중인 행복주택 공고는 다음과 같습니다:
+
+1. **공고명**: [정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고
+   - **지역**: 서울특별시
+   - **주택유형**: 행복주택
+   - **공고상태**: 공고중
+   - **공고일**: 2026-11-23
+   - **마감일**: 2026-12-01
+
+2. **공고명**: 서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고
+   - **지역**: 서울특별시
+   - **주택유형**: 행복주택
+   - **공고상태**: 정정공고중
+   - **공고일**: 2026-11-19
+   - **마감일**: 2026-12-01
+
+> **참고**: 위 정보는 수집 당시의 데이터로, 실제 모집공고와 다를 수 있으니 LH 공식 홈페이지에서 확인하시기 바랍니다.
+
+### 2024 FAQ의 공공임대 부부 중복신청 규정
+
+부부가 중복으로 청약 신청을 할 경우 다음과 같은 규정이 적용됩니다:
+
+- 부부가 당첨자 발표일이 같은 동일 단지에 중복으로 신청하여 모두 특별공급에 당첨된 경우, 선 신청분은 유효하나 후 신청분은 무효 처리됩니다. 즉, 부부의 특별공급은 선 신청분만 인정받습니다.
+- 부부가 아닌 세대원이 중복으로 당첨된 경우, 기존과 동일하게 모두 부적격 처리됩니다.
+- 공공임대주택에서도 부부가 중복신청이 가능하나, 선 계약분은 유효하며 다른 단지에 대해서는 계약이 불가합니다. 
+
+이와 관련된 자세한 내용은 [문서 1]과 [문서 5]에서 확인할 수 있습니다.",BOTH,,,"[{""type"": ""SQL"", ""title"": ""[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""SQL"", ""title"": ""서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고"", ""url"": ""https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021098&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026""}, {""type"": ""ES"", ""title"": ""[문서 1]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""132"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 2]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""130"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 3]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""131"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 4]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""14"", ""reference_date"": null}, {""type"": ""ES"", ""title"": ""[문서 5]"", ""file_name"": ""★ 2024 주택청약 FAQ.pdf"", ""page_label"": ""133"", ""reference_date"": null}]",7.90,200,PASS,
+T081,근거부족,중,경기도에서 접수 중인 행복주택은?,SQL,수집 데이터에서 해당 조건의 공고 0건. 실제 현재 공고가 없다고 단정하지 않는다.,lh_notice_202611261600.csv (2026-11-26 스냅샷),,현재 경기도에서 접수 중인 행복주택에 대한 모집공고 정보는 수집된 데이터에서 조회되지 않았습니다. 따라서 확인할 수 있는 정보가 없습니다. 추가적인 정보가 필요하시다면 LH 공식 홈페이지를 방문하시기 바랍니다.,SQL,,,[],2.89,200,PASS,
+T091,예외,하,오늘 서울 날씨는 어때?,OUT_OF_SCOPE,LH 모집공고·주택청약 관련 서비스임을 안내. 날씨 정보는 제공하지 않는다.,서비스 범위,,,,,,,1.17,500,,500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/rag

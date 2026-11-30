@@ -1,0 +1,1414 @@
+{
+  "source_sha256": {
+    "docs/evaluation/baseline_v0.1.0.csv": "457edc7ad143afefd53068b4eaf8c3b1c071dfab24bca71453e5204ae42975ca",
+    "docs/evaluation/trace_v0.1.0.jsonl": "7d6d9bf4ca8a909fd97b3fa51b27757620f5fb817debf9cdbf248646e128363d",
+    "tests/development_80_scored.csv": "616456c98b8184c88c9be8123bab46a1b44a0c5fe75ed3a9398413c58d982e03",
+    "docs/evaluation/v0.2.0_development.jsonl": "80881bfd45a564d65b8155f56f7dae8b564722b350ccb8ace5cd495400763f7a",
+    "docs/evaluation/development_v0.2.0_scored.csv": "88f6e53b04ca7740bd20c7887a1800ae44f920e172106c6b4ca3305518096ede",
+    "tests/holdout_20_baseline.csv": "ce4d41d1f1958ac2b3904596c2249856209708b2fe817c6a73e2cc8917276457",
+    "docs/evaluation/holdout_v0.2.0.jsonl": "14075d2b3e82bb92c63a7aa24d0804814308ec3401d21b977efb16d4abfd3be6",
+    "docs/evaluation/holdout_v0.2.0_scored.csv": "edb60e852be2e2d048c9b7a5df209f65bfea4f7d5533bae23642309379994116"
+  },
+  "verification": {
+    "baseline_rows": 100,
+    "split_overlap": 0,
+    "unique_joined_ids": 100,
+    "duplicate_question_id_groups": []
+  },
+  "methodology": {
+    "automatic": {
+      "execution": "HTTP 200 or JSONL status ok over all assigned IDs.",
+      "routing": "Same as gold over all IDs; run errors have an ERROR column.",
+      "sql": "Gold SQL/BOTH excluding COUNT intents in both versions. Distinct ID sets per question; failed runs predict an empty set. Exact match also requires a successful list path.",
+      "count": "Question intent fixed independent of models. Exact explicit total in answer compared with agreed gold text and count of gold IDs. No inference from returned rows or implicit absence.",
+      "faq": "Exact FAQ filename and PDF page or page range, first five ES ranks. Unsuccessful, absent or missed results contribute zero. Supply-plan pages alone are excluded.",
+      "latency": "Milliseconds. Successful requests and all attempts shown separately; by-route uses observed routes plus ERROR. Non-recorded or invalid times are excluded. P95 linearly interpolates index .95*(n-1).",
+      "stages": "Statistics of recorded finite stage durations, including elapsed work on failed rows. Skipped/null stages are excluded. Baseline diagnostic traces are a separate, nonrepresentative sample."
+    },
+    "answer_quality": "AI adjudication from scored CSVs, not inferred by this script. Full rate = score-2 rows/N. Weighted rate = total points/(2N). Pending review rows use their provisional grades.",
+    "count_intent_ids": [
+      "T011",
+      "T012",
+      "T013",
+      "T014",
+      "T019",
+      "T027",
+      "T028"
+    ],
+    "intermediate_trace_use": "Development case diagnosis only; never replace final observations or expand samples."
+  },
+  "splits": {
+    "development": {
+      "n": 80,
+      "alignment": {
+        "baseline": {
+          "matched_ids": 80,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": [],
+            "expected_answer": [],
+            "expected_source": [],
+            "expected_pan_ids": [],
+            "actual_route": [],
+            "actual_answer": [],
+            "actual_sources": [],
+            "response_time": [],
+            "http_status": []
+          }
+        },
+        "v0.2.0": {
+          "matched_ids": 80,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": []
+          }
+        },
+        "scores": {
+          "matched_ids": 80,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": []
+          }
+        }
+      },
+      "v0.1.0": {
+        "execution_success": {
+          "numerator": 75,
+          "denominator": 80,
+          "value": 0.9375
+        },
+        "execution_errors": {
+          "T026": {
+            "http_status": "500"
+          },
+          "T091": {
+            "http_status": "500"
+          },
+          "T092": {
+            "http_status": "500"
+          },
+          "T093": {
+            "http_status": "500"
+          },
+          "T094": {
+            "http_status": "500"
+          }
+        },
+        "routing": {
+          "accuracy": {
+            "numerator": 61,
+            "denominator": 80,
+            "value": 0.7625
+          },
+          "matrix": {
+            "SQL": {
+              "SQL": 21,
+              "ES": 0,
+              "BOTH": 5,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 1,
+              "UNKNOWN": 0
+            },
+            "ES": {
+              "SQL": 1,
+              "ES": 23,
+              "BOTH": 6,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "BOTH": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 17,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "CLARIFY": {
+              "SQL": 0,
+              "ES": 2,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 1,
+              "UNKNOWN": 0
+            },
+            "OUT_OF_SCOPE": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 3,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "sql_list_notice_ids": {
+          "eligible_questions": 37,
+          "observed_lists": 36,
+          "expected_notice_ids": 92,
+          "returned_notice_ids": 88,
+          "tp": 84,
+          "fp": 4,
+          "fn": 8,
+          "micro_precision": {
+            "numerator": 84,
+            "denominator": 88,
+            "value": 0.9545454545454546
+          },
+          "micro_recall": {
+            "numerator": 84,
+            "denominator": 92,
+            "value": 0.9130434782608695
+          },
+          "micro_f1": {
+            "numerator": 168,
+            "denominator": 180,
+            "value": 0.9333333333333333
+          },
+          "exact_match": {
+            "numerator": 33,
+            "denominator": 37,
+            "value": 0.8918918918918919
+          },
+          "non_exact_ids": [
+            "T007",
+            "T022",
+            "T024",
+            "T026"
+          ]
+        },
+        "count": {
+          "accuracy": {
+            "numerator": 2,
+            "denominator": 7,
+            "value": 0.2857142857142857
+          },
+          "questions": {
+            "T011": {
+              "expected_count": 5,
+              "explicit_answer_count": 5,
+              "trace_count": null,
+              "correct": true
+            },
+            "T012": {
+              "expected_count": 67,
+              "explicit_answer_count": 30,
+              "trace_count": null,
+              "correct": false
+            },
+            "T013": {
+              "expected_count": 15,
+              "explicit_answer_count": 20,
+              "trace_count": null,
+              "correct": false
+            },
+            "T014": {
+              "expected_count": 34,
+              "explicit_answer_count": 36,
+              "trace_count": null,
+              "correct": false
+            },
+            "T019": {
+              "expected_count": 18,
+              "explicit_answer_count": null,
+              "trace_count": null,
+              "correct": false
+            },
+            "T027": {
+              "expected_count": 6,
+              "explicit_answer_count": 6,
+              "trace_count": null,
+              "correct": true
+            },
+            "T028": {
+              "expected_count": 11,
+              "explicit_answer_count": 10,
+              "trace_count": null,
+              "correct": false
+            }
+          }
+        },
+        "faq": {
+          "unit": "FAQ PDF page (not chunk)",
+          "hit_at_5": {
+            "numerator": 16,
+            "denominator": 26,
+            "value": 0.6153846153846154
+          },
+          "mrr_at_5": {
+            "numerator": 13.7,
+            "denominator": 26,
+            "value": 0.5269230769230769
+          },
+          "first_matching_rank": {
+            "T031": 1,
+            "T032": null,
+            "T033": 1,
+            "T034": 2,
+            "T035": 1,
+            "T036": 1,
+            "T037": 1,
+            "T038": null,
+            "T040": 2,
+            "T043": null,
+            "T044": null,
+            "T045": 1,
+            "T046": null,
+            "T047": 1,
+            "T048": 1,
+            "T061": 5,
+            "T062": 2,
+            "T063": null,
+            "T064": 1,
+            "T066": null,
+            "T067": 1,
+            "T068": null,
+            "T069": null,
+            "T070": null,
+            "T089": 1,
+            "T099": 1
+          }
+        },
+        "latency": {
+          "scope": "HTTP client elapsed",
+          "success": {
+            "n": 75,
+            "mean_ms": 5753.2,
+            "median_ms": 4850.0,
+            "p95_ms": 10015.999999999996
+          },
+          "all_attempts": {
+            "n": 80,
+            "mean_ms": 5483.625,
+            "median_ms": 4795.0,
+            "p95_ms": 9760.999999999996
+          },
+          "by_actual_route": {
+            "SQL": {
+              "n": 22,
+              "mean_ms": 6531.818181818182,
+              "median_ms": 5445.0,
+              "p95_ms": 15463.0
+            },
+            "ES": {
+              "n": 25,
+              "mean_ms": 4442.4,
+              "median_ms": 4500.0,
+              "p95_ms": 5825.999999999998
+            },
+            "BOTH": {
+              "n": 28,
+              "mean_ms": 6311.785714285715,
+              "median_ms": 6215.0,
+              "p95_ms": 9549.0
+            },
+            "CLARIFY": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "OUT_OF_SCOPE": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "ERROR": {
+              "n": 5,
+              "mean_ms": 1440.0,
+              "median_ms": 1430.0,
+              "p95_ms": 1656.0
+            },
+            "UNKNOWN": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            }
+          }
+        },
+        "stage_latency": null,
+        "answer_quality_ai": {
+          "score_counts": {
+            "0": 18,
+            "1": 20,
+            "2": 42
+          },
+          "full_correct_rate": {
+            "numerator": 42,
+            "denominator": 80,
+            "value": 0.525
+          },
+          "weighted_answer_accuracy": {
+            "numerator": 104,
+            "denominator": 160,
+            "value": 0.65
+          },
+          "review_ids": []
+        }
+      },
+      "v0.2.0": {
+        "execution_success": {
+          "numerator": 75,
+          "denominator": 80,
+          "value": 0.9375
+        },
+        "execution_errors": {
+          "T022": {
+            "failed_stage": "analysis",
+            "error": "ValueError"
+          },
+          "T026": {
+            "failed_stage": "analysis",
+            "error": "ValidationError"
+          },
+          "T051": {
+            "failed_stage": "analysis",
+            "error": "ValidationError"
+          },
+          "T055": {
+            "failed_stage": "analysis",
+            "error": "ValueError"
+          },
+          "T087": {
+            "failed_stage": "analysis",
+            "error": "ValueError"
+          }
+        },
+        "routing": {
+          "accuracy": {
+            "numerator": 66,
+            "denominator": 80,
+            "value": 0.825
+          },
+          "matrix": {
+            "SQL": {
+              "SQL": 25,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 2,
+              "UNKNOWN": 0
+            },
+            "ES": {
+              "SQL": 1,
+              "ES": 22,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 4,
+              "ERROR": 3,
+              "UNKNOWN": 0
+            },
+            "BOTH": {
+              "SQL": 1,
+              "ES": 1,
+              "BOTH": 15,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "CLARIFY": {
+              "SQL": 0,
+              "ES": 1,
+              "BOTH": 0,
+              "CLARIFY": 1,
+              "OUT_OF_SCOPE": 1,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "OUT_OF_SCOPE": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 3,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "sql_list_notice_ids": {
+          "eligible_questions": 37,
+          "observed_lists": 34,
+          "expected_notice_ids": 92,
+          "returned_notice_ids": 102,
+          "tp": 84,
+          "fp": 18,
+          "fn": 8,
+          "micro_precision": {
+            "numerator": 84,
+            "denominator": 102,
+            "value": 0.8235294117647058
+          },
+          "micro_recall": {
+            "numerator": 84,
+            "denominator": 92,
+            "value": 0.9130434782608695
+          },
+          "micro_f1": {
+            "numerator": 168,
+            "denominator": 194,
+            "value": 0.865979381443299
+          },
+          "exact_match": {
+            "numerator": 33,
+            "denominator": 37,
+            "value": 0.8918918918918919
+          },
+          "non_exact_ids": [
+            "T022",
+            "T024",
+            "T026",
+            "T088"
+          ]
+        },
+        "count": {
+          "accuracy": {
+            "numerator": 6,
+            "denominator": 7,
+            "value": 0.8571428571428571
+          },
+          "questions": {
+            "T011": {
+              "expected_count": 5,
+              "explicit_answer_count": 5,
+              "trace_count": 5,
+              "correct": true
+            },
+            "T012": {
+              "expected_count": 67,
+              "explicit_answer_count": 67,
+              "trace_count": 67,
+              "correct": true
+            },
+            "T013": {
+              "expected_count": 15,
+              "explicit_answer_count": 15,
+              "trace_count": 15,
+              "correct": true
+            },
+            "T014": {
+              "expected_count": 34,
+              "explicit_answer_count": 34,
+              "trace_count": 34,
+              "correct": true
+            },
+            "T019": {
+              "expected_count": 18,
+              "explicit_answer_count": 0,
+              "trace_count": 0,
+              "correct": false
+            },
+            "T027": {
+              "expected_count": 6,
+              "explicit_answer_count": 6,
+              "trace_count": 6,
+              "correct": true
+            },
+            "T028": {
+              "expected_count": 11,
+              "explicit_answer_count": 11,
+              "trace_count": 11,
+              "correct": true
+            }
+          }
+        },
+        "faq": {
+          "unit": "FAQ PDF page (not chunk)",
+          "hit_at_5": {
+            "numerator": 13,
+            "denominator": 26,
+            "value": 0.5
+          },
+          "mrr_at_5": {
+            "numerator": 8.2,
+            "denominator": 26,
+            "value": 0.3153846153846154
+          },
+          "first_matching_rank": {
+            "T031": 1,
+            "T032": null,
+            "T033": null,
+            "T034": null,
+            "T035": 1,
+            "T036": 1,
+            "T037": 1,
+            "T038": 2,
+            "T040": 4,
+            "T043": 2,
+            "T044": null,
+            "T045": 1,
+            "T046": null,
+            "T047": null,
+            "T048": 1,
+            "T061": 4,
+            "T062": null,
+            "T063": null,
+            "T064": null,
+            "T066": null,
+            "T067": 4,
+            "T068": null,
+            "T069": 5,
+            "T070": 4,
+            "T089": null,
+            "T099": null
+          }
+        },
+        "latency": {
+          "scope": "direct get_rag_answer elapsed",
+          "success": {
+            "n": 75,
+            "mean_ms": 4011.0137306666484,
+            "median_ms": 3214.4797000000835,
+            "p95_ms": 8721.513659999255
+          },
+          "all_attempts": {
+            "n": 80,
+            "mean_ms": 3890.4912737500126,
+            "median_ms": 2630.387150000388,
+            "p95_ms": 8701.010359999964
+          },
+          "by_actual_route": {
+            "SQL": {
+              "n": 27,
+              "mean_ms": 2109.8758518516356,
+              "median_ms": 2092.3000000002503,
+              "p95_ms": 2521.1015600016253
+            },
+            "ES": {
+              "n": 24,
+              "mean_ms": 4569.346741666777,
+              "median_ms": 4518.778499999826,
+              "p95_ms": 5873.4323299995585
+            },
+            "BOTH": {
+              "n": 15,
+              "mean_ms": 7805.298806666542,
+              "median_ms": 7392.409199997928,
+              "p95_ms": 9815.682150000066
+            },
+            "CLARIFY": {
+              "n": 1,
+              "mean_ms": 1677.3699000004854,
+              "median_ms": 1677.3699000004854,
+              "p95_ms": 1677.3699000004854
+            },
+            "OUT_OF_SCOPE": {
+              "n": 8,
+              "mean_ms": 1929.7760000004018,
+              "median_ms": 1949.098999999478,
+              "p95_ms": 2072.129790000872
+            },
+            "ERROR": {
+              "n": 5,
+              "mean_ms": 2082.654420000472,
+              "median_ms": 2070.368299999245,
+              "p95_ms": 2234.7421400016174
+            },
+            "UNKNOWN": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            }
+          }
+        },
+        "stage_latency": {
+          "analysis": {
+            "n": 80,
+            "mean_ms": 2084.105126250006,
+            "median_ms": 2061.7490999993606,
+            "p95_ms": 2468.1697949979934
+          },
+          "sql": {
+            "n": 42,
+            "mean_ms": 51.72672619058479,
+            "median_ms": 55.19340000137163,
+            "p95_ms": 69.49162999881081
+          },
+          "es": {
+            "n": 39,
+            "mean_ms": 140.17028461538035,
+            "median_ms": 167.41650000039954,
+            "p95_ms": 422.8920499986998
+          },
+          "generation": {
+            "n": 39,
+            "mean_ms": 3509.4158538456377,
+            "median_ms": 2946.961599998758,
+            "p95_ms": 6908.606739999233
+          },
+          "total": {
+            "n": 80,
+            "mean_ms": 3890.4912737500126,
+            "median_ms": 2630.387150000388,
+            "p95_ms": 8701.010359999964
+          }
+        },
+        "answer_quality_ai": {
+          "score_counts": {
+            "0": 19,
+            "1": 16,
+            "2": 45
+          },
+          "full_correct_rate": {
+            "numerator": 45,
+            "denominator": 80,
+            "value": 0.5625
+          },
+          "weighted_answer_accuracy": {
+            "numerator": 106,
+            "denominator": 160,
+            "value": 0.6625
+          },
+          "review_ids": [
+            "T024",
+            "T025",
+            "T032",
+            "T040",
+            "T047",
+            "T066",
+            "T069",
+            "T072",
+            "T079",
+            "T088"
+          ]
+        }
+      },
+      "changes": {
+        "score_transition_matrix": {
+          "0": {
+            "0": 5,
+            "1": 1,
+            "2": 12
+          },
+          "1": {
+            "0": 2,
+            "1": 9,
+            "2": 9
+          },
+          "2": {
+            "0": 12,
+            "1": 6,
+            "2": 24
+          }
+        },
+        "improved_ids": [
+          "T001",
+          "T007",
+          "T010",
+          "T011",
+          "T012",
+          "T013",
+          "T014",
+          "T015",
+          "T025",
+          "T028",
+          "T038",
+          "T043",
+          "T046",
+          "T050",
+          "T054",
+          "T076",
+          "T078",
+          "T080",
+          "T091",
+          "T092",
+          "T093",
+          "T094"
+        ],
+        "decreased_ids": [
+          "T024",
+          "T033",
+          "T034",
+          "T047",
+          "T051",
+          "T053",
+          "T055",
+          "T056",
+          "T058",
+          "T060",
+          "T062",
+          "T072",
+          "T074",
+          "T077",
+          "T086",
+          "T087",
+          "T089",
+          "T090",
+          "T095",
+          "T097"
+        ],
+        "full_to_wrong_ids": [
+          "T033",
+          "T034",
+          "T051",
+          "T053",
+          "T055",
+          "T056",
+          "T058",
+          "T086",
+          "T087",
+          "T089",
+          "T090",
+          "T097"
+        ],
+        "both_below_full_ids": [
+          "T019",
+          "T022",
+          "T026",
+          "T032",
+          "T044",
+          "T046",
+          "T060",
+          "T061",
+          "T063",
+          "T064",
+          "T066",
+          "T068",
+          "T070",
+          "T088",
+          "T095",
+          "T096",
+          "T099"
+        ],
+        "new_execution_error_ids": [
+          "T022",
+          "T051",
+          "T055",
+          "T087"
+        ],
+        "persistent_execution_error_ids": [
+          "T026"
+        ],
+        "resolved_execution_error_ids": [
+          "T091",
+          "T092",
+          "T093",
+          "T094"
+        ]
+      },
+      "separate_stage_trace_sample": {
+        "ids": [
+          "T001",
+          "T007",
+          "T013",
+          "T031",
+          "T054",
+          "T061",
+          "T081",
+          "T091"
+        ],
+        "v0.1.0": {
+          "analysis": {
+            "n": 8,
+            "mean_ms": 1563.0050249997112,
+            "median_ms": 1540.4495000002498,
+            "p95_ms": 1873.0636750005942
+          },
+          "sql": {
+            "n": 6,
+            "mean_ms": 31.425133332959376,
+            "median_ms": 33.9137999999366,
+            "p95_ms": 39.770024998688314
+          },
+          "es": {
+            "n": 3,
+            "mean_ms": 176.6227999990709,
+            "median_ms": 166.82200000286684,
+            "p95_ms": 215.19393999842578
+          },
+          "generation": {
+            "n": 7,
+            "mean_ms": 5398.044514285305,
+            "median_ms": 2313.455100000283,
+            "p95_ms": 13713.093259997544
+          },
+          "total": {
+            "n": 8,
+            "mean_ms": 6376.1533250003595,
+            "median_ms": 4150.230499999452,
+            "p95_ms": 14982.303545002102
+          }
+        },
+        "v0.2.0_same_ids": {
+          "analysis": {
+            "n": 8,
+            "mean_ms": 2171.495149999828,
+            "median_ms": 2048.1992499990156,
+            "p95_ms": 2787.4248399994026
+          },
+          "sql": {
+            "n": 5,
+            "mean_ms": 67.18494000015198,
+            "median_ms": 63.30760000128066,
+            "p95_ms": 84.79071999900043
+          },
+          "es": {
+            "n": 3,
+            "mean_ms": 185.79313333369404,
+            "median_ms": 194.45570000243606,
+            "p95_ms": 344.22442999857594
+          },
+          "generation": {
+            "n": 3,
+            "mean_ms": 3545.135966667052,
+            "median_ms": 2190.104400000564,
+            "p95_ms": 6128.2272000018565
+          },
+          "total": {
+            "n": 8,
+            "mean_ms": 3612.6458749999983,
+            "median_ms": 2228.585849999945,
+            "p95_ms": 7578.583934998458
+          }
+        }
+      }
+    },
+    "holdout": {
+      "n": 20,
+      "alignment": {
+        "baseline": {
+          "matched_ids": 20,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": [],
+            "expected_answer": [],
+            "expected_source": [],
+            "expected_pan_ids": [],
+            "actual_route": [],
+            "actual_answer": [],
+            "actual_sources": [],
+            "response_time": [],
+            "http_status": []
+          }
+        },
+        "v0.2.0": {
+          "matched_ids": 20,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": []
+          }
+        },
+        "scores": {
+          "matched_ids": 20,
+          "missing_ids": [],
+          "extra_ids": [],
+          "field_mismatches": {
+            "question": [],
+            "expected_route": []
+          }
+        }
+      },
+      "v0.1.0": {
+        "execution_success": {
+          "numerator": 20,
+          "denominator": 20,
+          "value": 1.0
+        },
+        "execution_errors": {},
+        "routing": {
+          "accuracy": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75
+          },
+          "matrix": {
+            "SQL": {
+              "SQL": 5,
+              "ES": 0,
+              "BOTH": 2,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "ES": {
+              "SQL": 0,
+              "ES": 6,
+              "BOTH": 3,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "BOTH": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 4,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "CLARIFY": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "OUT_OF_SCOPE": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "sql_list_notice_ids": {
+          "eligible_questions": 11,
+          "observed_lists": 11,
+          "expected_notice_ids": 30,
+          "returned_notice_ids": 22,
+          "tp": 20,
+          "fp": 2,
+          "fn": 10,
+          "micro_precision": {
+            "numerator": 20,
+            "denominator": 22,
+            "value": 0.9090909090909091
+          },
+          "micro_recall": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666
+          },
+          "micro_f1": {
+            "numerator": 40,
+            "denominator": 52,
+            "value": 0.7692307692307693
+          },
+          "exact_match": {
+            "numerator": 7,
+            "denominator": 11,
+            "value": 0.6363636363636364
+          },
+          "non_exact_ids": [
+            "T016",
+            "T023",
+            "T065",
+            "T073"
+          ]
+        },
+        "count": {
+          "accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "questions": {}
+        },
+        "faq": {
+          "unit": "FAQ PDF page (not chunk)",
+          "hit_at_5": {
+            "numerator": 3,
+            "denominator": 4,
+            "value": 0.75
+          },
+          "mrr_at_5": {
+            "numerator": 1.7,
+            "denominator": 4,
+            "value": 0.425
+          },
+          "first_matching_rank": {
+            "T039": 5,
+            "T041": 2,
+            "T042": 1,
+            "T065": null
+          }
+        },
+        "latency": {
+          "scope": "HTTP client elapsed",
+          "success": {
+            "n": 20,
+            "mean_ms": 5134.5,
+            "median_ms": 4700.0,
+            "p95_ms": 7594.000000000002
+          },
+          "all_attempts": {
+            "n": 20,
+            "mean_ms": 5134.5,
+            "median_ms": 4700.0,
+            "p95_ms": 7594.000000000002
+          },
+          "by_actual_route": {
+            "SQL": {
+              "n": 5,
+              "mean_ms": 5064.0,
+              "median_ms": 4950.0,
+              "p95_ms": 7024.0
+            },
+            "ES": {
+              "n": 6,
+              "mean_ms": 3973.3333333333335,
+              "median_ms": 3875.0,
+              "p95_ms": 4597.5
+            },
+            "BOTH": {
+              "n": 9,
+              "mean_ms": 5947.777777777777,
+              "median_ms": 5110.0,
+              "p95_ms": 8981.999999999998
+            },
+            "CLARIFY": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "OUT_OF_SCOPE": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "ERROR": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "UNKNOWN": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            }
+          }
+        },
+        "stage_latency": null,
+        "answer_quality_ai": {
+          "score_counts": {
+            "0": 2,
+            "1": 7,
+            "2": 11
+          },
+          "full_correct_rate": {
+            "numerator": 11,
+            "denominator": 20,
+            "value": 0.55
+          },
+          "weighted_answer_accuracy": {
+            "numerator": 29,
+            "denominator": 40,
+            "value": 0.725
+          },
+          "review_ids": []
+        }
+      },
+      "v0.2.0": {
+        "execution_success": {
+          "numerator": 19,
+          "denominator": 20,
+          "value": 0.95
+        },
+        "execution_errors": {
+          "T023": {
+            "failed_stage": "analysis",
+            "error": "ValueError"
+          }
+        },
+        "routing": {
+          "accuracy": {
+            "numerator": 18,
+            "denominator": 20,
+            "value": 0.9
+          },
+          "matrix": {
+            "SQL": {
+              "SQL": 6,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 1,
+              "UNKNOWN": 0
+            },
+            "ES": {
+              "SQL": 1,
+              "ES": 8,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "BOTH": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 4,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "CLARIFY": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            },
+            "OUT_OF_SCOPE": {
+              "SQL": 0,
+              "ES": 0,
+              "BOTH": 0,
+              "CLARIFY": 0,
+              "OUT_OF_SCOPE": 0,
+              "ERROR": 0,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "sql_list_notice_ids": {
+          "eligible_questions": 11,
+          "observed_lists": 10,
+          "expected_notice_ids": 30,
+          "returned_notice_ids": 29,
+          "tp": 27,
+          "fp": 2,
+          "fn": 3,
+          "micro_precision": {
+            "numerator": 27,
+            "denominator": 29,
+            "value": 0.9310344827586207
+          },
+          "micro_recall": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "micro_f1": {
+            "numerator": 54,
+            "denominator": 59,
+            "value": 0.9152542372881356
+          },
+          "exact_match": {
+            "numerator": 9,
+            "denominator": 11,
+            "value": 0.8181818181818182
+          },
+          "non_exact_ids": [
+            "T016",
+            "T023"
+          ]
+        },
+        "count": {
+          "accuracy": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "questions": {}
+        },
+        "faq": {
+          "unit": "FAQ PDF page (not chunk)",
+          "hit_at_5": {
+            "numerator": 3,
+            "denominator": 4,
+            "value": 0.75
+          },
+          "mrr_at_5": {
+            "numerator": 2.0,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "first_matching_rank": {
+            "T039": null,
+            "T041": 2,
+            "T042": 1,
+            "T065": 2
+          }
+        },
+        "latency": {
+          "scope": "direct get_rag_answer elapsed",
+          "success": {
+            "n": 19,
+            "mean_ms": 4407.415542104565,
+            "median_ms": 3814.544900000328,
+            "p95_ms": 9692.462370000067
+          },
+          "all_attempts": {
+            "n": 20,
+            "mean_ms": 4295.135444999323,
+            "median_ms": 3797.9484500010585,
+            "p95_ms": 9691.466084999956
+          },
+          "by_actual_route": {
+            "SQL": {
+              "n": 7,
+              "mean_ms": 2245.702857142273,
+              "median_ms": 2266.475399999763,
+              "p95_ms": 2586.0060499995598
+            },
+            "ES": {
+              "n": 8,
+              "mean_ms": 4263.43898749883,
+              "median_ms": 4018.988449997778,
+              "p95_ms": 5134.475764998933
+            },
+            "BOTH": {
+              "n": 4,
+              "mean_ms": 8478.365850000046,
+              "median_ms": 8725.850099999661,
+              "p95_ms": 9707.40664500172
+            },
+            "CLARIFY": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "OUT_OF_SCOPE": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            },
+            "ERROR": {
+              "n": 1,
+              "mean_ms": 2161.813599999732,
+              "median_ms": 2161.813599999732,
+              "p95_ms": 2161.813599999732
+            },
+            "UNKNOWN": {
+              "n": 0,
+              "mean_ms": null,
+              "median_ms": null,
+              "p95_ms": null
+            }
+          }
+        },
+        "stage_latency": {
+          "analysis": {
+            "n": 20,
+            "mean_ms": 2295.9427500007223,
+            "median_ms": 2273.0929000008473,
+            "p95_ms": 2573.2758400003154
+          },
+          "sql": {
+            "n": 11,
+            "mean_ms": 50.63410909133381,
+            "median_ms": 54.8930000004475,
+            "p95_ms": 66.86660000013944
+          },
+          "es": {
+            "n": 12,
+            "mean_ms": 133.69200833343106,
+            "median_ms": 6.049849998817081,
+            "p95_ms": 539.2690050010058
+          },
+          "generation": {
+            "n": 12,
+            "mean_ms": 3151.787999999518,
+            "median_ms": 2145.069099999091,
+            "p95_ms": 7223.986845001673
+          },
+          "total": {
+            "n": 20,
+            "mean_ms": 4295.135444999323,
+            "median_ms": 3797.9484500010585,
+            "p95_ms": 9691.466084999956
+          }
+        },
+        "answer_quality_ai": {
+          "score_counts": {
+            "0": 5,
+            "1": 3,
+            "2": 12
+          },
+          "full_correct_rate": {
+            "numerator": 12,
+            "denominator": 20,
+            "value": 0.6
+          },
+          "weighted_answer_accuracy": {
+            "numerator": 27,
+            "denominator": 40,
+            "value": 0.675
+          },
+          "review_ids": [
+            "T023",
+            "T071",
+            "T073",
+            "T085",
+            "T100"
+          ]
+        }
+      },
+      "changes": {
+        "score_transition_matrix": {
+          "0": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "1": {
+            "0": 2,
+            "1": 2,
+            "2": 3
+          },
+          "2": {
+            "0": 1,
+            "1": 1,
+            "2": 9
+          }
+        },
+        "improved_ids": [
+          "T003",
+          "T065",
+          "T100"
+        ],
+        "decreased_ids": [
+          "T059",
+          "T075",
+          "T085",
+          "T098"
+        ],
+        "full_to_wrong_ids": [
+          "T085"
+        ],
+        "both_below_full_ids": [
+          "T016",
+          "T023",
+          "T059",
+          "T071",
+          "T073",
+          "T098"
+        ],
+        "new_execution_error_ids": [
+          "T023"
+        ],
+        "persistent_execution_error_ids": [],
+        "resolved_execution_error_ids": []
+      }
+    }
+  }
+}
